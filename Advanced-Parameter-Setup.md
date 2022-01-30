@@ -1,4 +1,3 @@
-# Advanced Parameter Setup
 This section will go over the various parameter types, which ones are appropriate to use, and how to set them up in Animator Controllers in order to use them for VRCFaceTracking.
 
 ## Parameters in General
